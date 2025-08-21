@@ -1,0 +1,14 @@
+C:\Users\GrandGabriel\Desktop\Sistema de Estacionamento\obj\Debug\net9.0\Sistema de Estacionamento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GrandGabriel\Desktop\Sistema de Estacionamento\obj\Debug\net9.0\Sistema de Estacionamento.AssemblyInfoInputs.cache
+C:\Users\GrandGabriel\Desktop\Sistema de Estacionamento\obj\Debug\net9.0\Sistema de Estacionamento.AssemblyInfo.cs
+C:\Users\GrandGabriel\Desktop\Sistema de Estacionamento\obj\Debug\net9.0\Sistema de Estacionamento.csproj.CoreCompileInputs.cache
+C:\Users\GrandGabriel\Desktop\Sistema de Estacionamento\bin\Debug\net9.0\Sistema de Estacionamento.exe
+C:\Users\GrandGabriel\Desktop\Sistema de Estacionamento\bin\Debug\net9.0\Sistema de Estacionamento.deps.json
+C:\Users\GrandGabriel\Desktop\Sistema de Estacionamento\bin\Debug\net9.0\Sistema de Estacionamento.runtimeconfig.json
+C:\Users\GrandGabriel\Desktop\Sistema de Estacionamento\bin\Debug\net9.0\Sistema de Estacionamento.dll
+C:\Users\GrandGabriel\Desktop\Sistema de Estacionamento\bin\Debug\net9.0\Sistema de Estacionamento.pdb
+C:\Users\GrandGabriel\Desktop\Sistema de Estacionamento\obj\Debug\net9.0\Sistema de Estacionamento.dll
+C:\Users\GrandGabriel\Desktop\Sistema de Estacionamento\obj\Debug\net9.0\refint\Sistema de Estacionamento.dll
+C:\Users\GrandGabriel\Desktop\Sistema de Estacionamento\obj\Debug\net9.0\Sistema de Estacionamento.pdb
+C:\Users\GrandGabriel\Desktop\Sistema de Estacionamento\obj\Debug\net9.0\Sistema de Estacionamento.genruntimeconfig.cache
+C:\Users\GrandGabriel\Desktop\Sistema de Estacionamento\obj\Debug\net9.0\ref\Sistema de Estacionamento.dll
